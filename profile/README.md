@@ -11,7 +11,7 @@
 
 Afterfault builds environments where software teams and AI agents can explore how real systems
 behave under failure. Run your application in an isolated environment, introduce crashes, delays and
-lost connections, and inspect what happened.
+lost connections, and inspect what happened. The company also builds the verification layer for agents: generating code is easy, so it gives agents evals to test code and outputs against past scenarios and prove they work.
 
 We’re building infrastructure that lets engineers and agents use those environments throughout
 development: investigate failures, test changes and carry useful scenarios forward as systems evolve.
